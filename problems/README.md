@@ -9,7 +9,7 @@ A curated, two-tier collection of graded programming challenges designed to tran
 | Tier | Directory | Focus Area | Problems Count |
 | :--- | :--- | :--- | :---: |
 | **Level-01** | [`Level-01/`](./Level-01/) | I/O, Formatting, Operators & Conditional Branching | 10 Problems |
-| **Level-02** | [`Level-02/`](./Level-02/) | Iteration (For, While), Math, Factorials, Patterns, Functions & Recursion | 26 Problems |
+| **Level-02** | [`Level-02/`](./Level-02/) | Iteration (For, While), Math, Factorials, Patterns, Functions & Recursion | 27 Problems |
 
 ---
 
@@ -56,6 +56,7 @@ A curated, two-tier collection of graded programming challenges designed to tran
 24. [`35_sum_digits_recursion.c`](./Level-02/35_sum_digits_recursion.c) — Recursive sum of digits of a positive integer.
 25. [`36_power_recursion.c`](./Level-02/36_power_recursion.c) — Recursive power calculation (`base^exponent`) with edge-case checks.
 26. [`37_count_digits_recursion.c`](./Level-02/37_count_digits_recursion.c) — Recursive digit count of a non-negative integer.
+27. [`38_reverse_number_recursion.c`](./Level-02/38_reverse_number_recursion.c) — Recursive integer reversal using tail-recursive accumulator.
 
 ---
 

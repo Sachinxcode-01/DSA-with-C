@@ -60,7 +60,7 @@ Unlike higher-level languages that abstract memory management behind automatic g
 | # | Module | Core Concepts | Status |
 | :---: | :--- | :--- | :---: |
 | **01** | **[01-C-Basics](./01-C-Basics/)** | Syntax, Data Types, Operators, Conditionals, Loops, Jump Statements | 🟢 Complete |
-| **02** | **[Practice & Problems](./problems/)** | Level-01 (Basics & Logic) & Level-02 (Loops, Patterns, Factorials) | 🟢 32+ Solved |
+| **02** | **[Practice & Problems](./problems/)** | Level-01 (Basics & Logic) & Level-02 (Loops, Patterns, Factorials) | 🟢 33+ Solved |
 | **03** | **[02-Control-Flow](./02-Control-Flow/)** | Advanced Decision Making, State Machines, Nested Evaluations | 🟡 In Progress |
 | **04** | **[03-Functions-Scope](./03-Functions-Scope/)** | Call by Value vs Reference, Recursion Foundations, Storage Classes | 🟡 In Progress |
 | **05** | **[04-Arrays-Strings](./04-Arrays-Strings/)** | 1D/2D Matrix Operations, String Manipulation, Pointer Decays | ⚪ Scheduled |
@@ -160,7 +160,8 @@ DSAwithC/
 │       ├── 34_recursion_reverse_numbers.c # Recursive countdown printing (N to 1)
 │       ├── 35_sum_digits_recursion.c  # Recursive sum of digits of a number
 │       ├── 36_power_recursion.c       # Recursive power calculation (base^exponent)
-│       └── 37_count_digits_recursion.c # Recursive digit counter for an integer
+│       ├── 37_count_digits_recursion.c # Recursive digit counter for an integer
+│       └── 38_reverse_number_recursion.c # Recursive integer reversal with accumulator
 │
 ├── 03-Functions-Scope/                # Modular programming & variable scope
 │   ├── function_intro.c               # Function declaration, call & definition
