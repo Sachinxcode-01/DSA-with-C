@@ -9,7 +9,7 @@ A curated, two-tier collection of graded programming challenges designed to tran
 | Tier | Directory | Focus Area | Problems Count |
 | :--- | :--- | :--- | :---: |
 | **Level-01** | [`Level-01/`](./Level-01/) | I/O, Formatting, Operators & Conditional Branching | 10 Problems |
-| **Level-02** | [`Level-02/`](./Level-02/) | Iteration (For, While), Math, Factorials, Patterns, Functions & Recursion | 23 Problems |
+| **Level-02** | [`Level-02/`](./Level-02/) | Iteration (For, While), Math, Factorials, Patterns, Functions & Recursion | 24 Problems |
 
 ---
 
@@ -53,6 +53,7 @@ A curated, two-tier collection of graded programming challenges designed to tran
 21. [`32_sum_natural_recursion.c`](./Level-02/32_sum_natural_recursion.c) — Sum of natural numbers up to N using recursion.
 22. [`33_fibonacci_recursion.c`](./Level-02/33_fibonacci_recursion.c) — Fibonacci sequence generation using tree recursion.
 23. [`34_recursion_reverse_numbers.c`](./Level-02/34_recursion_reverse_numbers.c) — Recursive reverse number sequence generation from N to 1.
+24. [`35_sum_digits_recursion.c`](./Level-02/35_sum_digits_recursion.c) — Recursive sum of digits of a positive integer.
 
 ---
 
